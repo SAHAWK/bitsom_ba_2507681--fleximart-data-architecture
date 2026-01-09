@@ -1,0 +1,5 @@
+Customers: Removed 1 duplicates
+Customers: Filled 5 missing emails
+Products: Removed 0 duplicates
+Products: Filled 0 missing prices
+Sales: Removed 1 duplicates
